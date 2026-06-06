@@ -1,0 +1,6 @@
+{
+  "name": "Life Is Tea",
+  "description": "A premium modern café website for 'Life Is Tea' in Ajmer, Rajasthan, featuring a handcrafted menu, reviews, and a premium cafe experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

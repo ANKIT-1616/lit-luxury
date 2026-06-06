@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Luxury Dark & Gold Custom Theme Colors */
+  --color-forest: #121319;          /* Deep Obsidian Midnight */
+  --color-forest-light: #1c1d25;    /* Premium Charcoal / Slate Carbon */
+  --color-forest-dark: #07080b;     /* Core Midnight Velvet Black */
+  --color-beige-warm: #ebdcb9;      /* Metallic / Champagne Soft Gold */
+  --color-beige-light: #0d0e12;     /* Master Dark Onyx Canvas Background */
+  --color-gold-accent: #dfba73;     /* Royal Burnished Honey Gold Accents */
+  --color-gold-light: #2c2518;      /* Deep Gold Line / Warm Brass Shadow */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-beige-light);
+  color: var(--color-beige-warm);
+  font-family: var(--font-sans);
+}
+
+/* Glassmorphism utility modified for deep Dark and Gold layout */
+.glass-effect {
+  background: rgba(18, 19, 25, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(223, 186, 115, 0.15);
+}
+
+.glass-effect-dark {
+  background: rgba(7, 8, 11, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(223, 186, 115, 0.08);
+}
+
+.glass-effect-light {
+  background: rgba(28, 29, 37, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(223, 186, 115, 0.22);
+}
+
+/* Custom Webkit scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-forest-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-accent);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-beige-warm);
+}
